@@ -1,0 +1,32 @@
+{
+  "name": "mdlint",
+  "version": "1.4.0",
+  "description": "Opinionated Markdown linter",
+  "main": "src/index.js",
+  "bin": {
+    "mdlint": "src/index.js"
+  },
+  "files": [
+    "src",
+    "docs/RULES.md",
+    "README.md"
+  ],
+  "scripts": {
+    "lint": "eslint src tests",
+    "test": "node --test",
+    "build": "node --check src/index.js && node --check src/rules/no-trailing-space.js && node --check src/rules/heading-increment.js"
+  },
+  "keywords": [
+    "markdown",
+    "lint",
+    "ci"
+  ],
+  "author": "mdlint contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
